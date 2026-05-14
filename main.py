@@ -6,6 +6,6 @@ def main():  # Определение порядка действий
     output_handler.output_result(a, b, action, result)
 
 if __name__ == "__main__" : # Запуск программы
+    print('Hello, Git!')
+    print("New feature!") # Эту строчку мы добавили сейчас
     main()
-
-
